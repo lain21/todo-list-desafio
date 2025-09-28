@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Todo List</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Todo List</h1>
+
+    <!-- Formulario -->
+    <div class="formulario">
+      <input id="nuevaTarea" placeholder="Nueva tarea" />
+      <button id="agregarTarea">Agregar</button>
+    </div>
+
+    <!-- Contenedor principal con 2 columnas -->
+    <div class="contenido">
+      <!-- Resumen a la izquierda -->
+      <div class="resumen">
+        <p><strong>Total:</strong> <span id="total-tareas">0</span></p>
+        <p><strong>Realizadas:</strong> <span id="tareas-realizadas">0</span></p>
+      </div>
+
+      <!-- Tabla a la derecha -->
+      <div class="tabla">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Tarea</th>
+              <th>Realizada</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody id="listaTareas"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
